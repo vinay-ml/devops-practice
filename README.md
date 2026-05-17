@@ -116,10 +116,4 @@ Main endpoints:
 - Product service: `GET http://localhost:5001/products`
 - API gateway: `GET http://localhost:4000/api/products`
 
-## AWS Notes
 
-Do not commit real `.env` files. For AWS deployment, configure environment variables in the target service:
-
-- `velocityvault-server`: DB host, DB user, DB password, DB name, allowed origins
-- `velocityvault-api-gateway`: product service URL, client origins
-- `velocityvault-client`: API gateway URL
