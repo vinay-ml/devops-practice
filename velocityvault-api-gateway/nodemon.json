@@ -1,0 +1,7 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "legacyWatch": true,
+  "ignore": ["node_modules", "build"],
+  "exec": "node src/server.js"
+}
